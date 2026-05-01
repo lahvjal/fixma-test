@@ -1,0 +1,16 @@
+{
+  "name": "Next.js + Tailwind + shadcn",
+  "framework": "nextjs",
+  "styleSystems": ["tailwind", "css-variables", "cva"],
+  "expectedPaths": [
+    "app",
+    "src/app",
+    "components/ui",
+    "src/components/ui",
+    "app/globals.css",
+    "src/app/globals.css",
+    "tailwind.config.ts",
+    "components.json"
+  ],
+  "editableTargets": ["className", "cva", "cssVariables", "tailwindConfig"]
+}

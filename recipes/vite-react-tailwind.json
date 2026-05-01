@@ -1,0 +1,13 @@
+{
+  "name": "Vite + React + Tailwind",
+  "framework": "vite",
+  "styleSystems": ["tailwind", "css-variables"],
+  "expectedPaths": [
+    "src",
+    "src/components",
+    "src/styles",
+    "tailwind.config.ts",
+    "tailwind.config.js"
+  ],
+  "editableTargets": ["className", "cssVariables", "tailwindConfig"]
+}
