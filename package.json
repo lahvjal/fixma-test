@@ -1,0 +1,17 @@
+{
+  "name": "fixma",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Fixma — a visual editor for real frontend code",
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "demo": "pnpm --filter @fixma/demo dev",
+    "server": "pnpm --filter @fixma/companion-server dev",
+    "web": "pnpm --filter @fixma/web dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
