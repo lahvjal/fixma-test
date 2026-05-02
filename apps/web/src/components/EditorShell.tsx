@@ -8,7 +8,8 @@ import { Preview } from "./Preview";
 import { Inspector } from "./Inspector";
 import { PatchPanel, type PatchHistoryEntry } from "./PatchPanel";
 
-const DEFAULT_PREVIEW = "http://127.0.0.1:4400/";
+const DEFAULT_PREVIEW =
+  process.env.NEXT_PUBLIC_FIXMA_PREVIEW_URL ?? "http://127.0.0.1:4400/";
 
 export function EditorShell(): React.ReactElement {
   const [profile, setProfile] = useState<ProjectProfile | null>(null);
